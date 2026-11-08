@@ -69,6 +69,38 @@
 .px_3 { padding-inline: var(--space-3, 1rem); }
 .py_3 { padding-block: var(--space-3, 1rem); }
 
+.m_4  { margin: var(--space-4, 2.25rem); }
+.mt_4 { margin-block-start: var(--space-4, 2.25rem); }
+.mb_4 { margin-bottom: var(--space-4, 2.25rem); }
+.ml_4 { margin-inline-start: var(--space-4, 2.25rem); }
+.mr_4 { margin-inline-end: var(--space-4, 2.25rem); }
+.mx_4 { margin-inline: var(--space-4, 2.25rem); }
+.my_4 { margin-block: var(--space-4, 2.25rem); }
+
+.p_4  { padding: var(--space-4, 2.25rem); }
+.pt_4 { padding-block-start: var(--space-4, 2.25rem); }
+.pb_4 { padding-bottom: var(--space-4, 2.25rem); }
+.pl_4 { padding-inline-start: var(--space-4, 2.25rem); }
+.pr_4 { padding-inline-end: var(--space-4, 2.25rem); }
+.px_4 { padding-inline: var(--space-4, 2.25rem); }
+.py_4 { padding-block: var(--space-4, 2.25rem); }
+
+.m_5  { margin: var(--space-5, 4.50rem); }
+.mt_5 { margin-block-start: var(--space-5, 4.50rem); }
+.mb_5 { margin-bottom: var(--space-5, 4.50rem); }
+.ml_5 { margin-inline-start: var(--space-5, 4.50rem); }
+.mr_5 { margin-inline-end: var(--space-5, 4.50rem); }
+.mx_5 { margin-inline: var(--space-5, 4.50rem); }
+.my_5 { margin-block: var(--space-5, 4.50rem); }
+
+.p_5  { padding: var(--space-5, 4.50rem); }
+.pt_5 { padding-block-start: var(--space-5, 4.50rem); }
+.pb_5 { padding-bottom: var(--space-5, 4.50rem); }
+.pl_5 { padding-inline-start: var(--space-5, 4.50rem); }
+.pr_5 { padding-inline-end: var(--space-5, 4.50rem); }
+.px_5 { padding-inline: var(--space-5, 4.50rem); }
+.py_5 { padding-block: var(--space-5, 4.50rem); }
+
 .w_100 { width: 100% !important; margin-inline: 0; padding: 0; }
 .w_75  { width: 75%; }
 .w_50  { width: 50%; }
@@ -87,9 +119,12 @@
 .h_50  { min-height: 50%; }
 .h_25  { min-height: 25%; }
 
-.h_1 { min-height: var(--space-1, 0.25rem); }
-.h_2 { min-height: var(--space-2, 0.5rem); }
-.h_3 { min-height: var(--space-3, 1rem); }
-.h_4 { min-height: var(--space-4, 2.25rem); }
-.h_5 { min-height: var(--space-5, 4.50rem); }
+.h_1 { min-height: 0.25rem }
+.h_2 { min-height: 0.50rem }
+.h_3 { min-height: 1rem }
+.h_4 { min-height: 2rem }
+.h_5 { min-height: 4rem }
+.h_6 { min-height: 8rem }
+.h_7 { min-height: 16rem }
+.h_8 { min-height: 32rem }
 
