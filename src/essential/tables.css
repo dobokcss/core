@@ -33,15 +33,16 @@
 
 .tb_border th,
 .tb_border td {
-    border: 1px solid var(--brand-lgt);
-}
-
-.tb_striped tbody tr:nth-child(odd) td {
-    background-color: var(--brand-lgt);
+    border: 1px solid var(--brand-ntl);
 }
 
 .tb_fill tr {
     margin-bottom: 10px;
+}
+
+.tb_fill td ,
+.tb_striped tbody tr:nth-child(odd) td {
+    background-color: var(--brand-soft);
 }
 
 .tb_fill td {
