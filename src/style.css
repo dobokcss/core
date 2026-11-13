@@ -5,19 +5,19 @@
  */
 
 
-/* Utilities (Atômicos) */
+/* Utilities */
 @import 'typography.css';
 @import 'colors.css';
 @import 'borders.css';
 @import 'spacing-dimension.css';
 
-/* Essential (Estrutura e Base) */
+/* Essential */
 @import 'essential/layout.css';
 @import 'essential/forms.css';
 @import 'essential/tables.css';
 @import 'essential/menu.css';
 
-/* Components (Elementos de UI) */
+/* Components */
 @import 'components/buttons.css';
 @import 'components/alerts.css';
 @import 'components/modal.css';
