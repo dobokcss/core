@@ -320,3 +320,33 @@
     .gr_xxl_12 { grid-column: span 12; }
 }
 
+@media (max-width: 576px) {
+    .gr_sm_static {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .gr_md_static {
+        width: 100%;
+    }
+}
+
+@media (max-width: 992px) {
+    .gr_lg_static {
+        width: 100%;
+    }
+}
+
+@media (max-width: 1280px) {
+    .gr_xl_static {
+        width: 100%;
+    }
+}
+
+@media (max-width: 1536px) {
+    .gr_xxl_static {
+        width: 100%;
+    }
+}
+
