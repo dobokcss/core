@@ -1,0 +1,132 @@
+/*!
+ * DobokCSS Utilities - colors
+ * https://dobokcss.github.io/components/accordion
+ * License: MIT
+ */
+
+
+.acc {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%;
+}
+
+.acc details {
+    background: var(--brand-lgt);
+    border: 1px solid var(--brand-soft);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.acc details:hover {
+    border-color: var(--brand-ntl);
+}
+
+.acc details[open] {
+    border-color: var(--accent-scn);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.acc summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem;
+    cursor: pointer;
+    color: var(--brand-drk);
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.4;
+    list-style: none;
+    user-select: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.acc summary::-webkit-details-marker {
+    display: none;
+}
+
+.acc summary:focus-visible {
+    outline: 2px solid var(--accent-scn);
+    outline-offset: -2px;
+}
+
+.acc summary::after {
+    content: "";
+    flex-shrink: 0;
+    width: 0.5rem;
+    height: 0.5rem;
+    margin-right: 0.25rem;
+    border-right: 2px solid var(--brand-ntl);
+    border-bottom: 2px solid var(--brand-ntl);
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.acc details[open] summary::after {
+    transform: translateY(2px) rotate(225deg);
+    border-color: var(--accent-scn);
+}
+
+.acc summary:hover {
+    background-color: var(--brand-soft);
+}
+
+.acc details[open] summary {
+    border-bottom: 1px solid var(--brand-soft);
+}
+
+.acc_body {
+    padding: 1rem;
+    color: var(--brand-drk);
+    font-size: 0.875rem;
+    line-height: 1.7;
+}
+
+.acc.acc_prm details[open],
+.acc.acc_prm summary:focus-visible,
+.acc.acc_prm details[open] summary::after {
+    border-color: var(--brand-prm);
+    outline-color: var(--brand-prm);
+}
+
+.acc.acc_scn details[open],
+.acc.acc_scn summary:focus-visible,
+.acc.acc_scn details[open] summary::after {
+    border-color: var(--brand-scn);
+    outline-color: var(--brand-scn);
+}
+
+.acc.acc_high details[open],
+.acc.acc_high summary:focus-visible,
+.acc.acc_high details[open] summary::after {
+    border-color: var(--accent-high);
+    outline-color: var(--accent-high);
+}
+
+.acc.acc_mid details[open],
+.acc.acc_mid summary:focus-visible,
+.acc.acc_mid details[open] summary::after {
+    border-color: var(--accent-mid);
+    outline-color: var(--accent-mid);
+}
+
+.acc.acc_low details[open],
+.acc.acc_low summary:focus-visible,
+.acc.acc_low details[open] summary::after {
+    border-color: var(--accent-low);
+    outline-color: var(--accent-low);
+}
+
+.acc.acc_info details[open],
+.acc.acc_info summary:focus-visible,
+.acc.acc_info details[open] summary::after {
+    border-color: var(--accent-info);
+    outline-color: var(--accent-info);
+}
+
+
+

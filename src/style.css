@@ -10,6 +10,7 @@
 @import 'colors.css';
 @import 'borders.css';
 @import 'spacing-dimension.css';
+@import 'accordion.css';
 
 /* Essential */
 @import 'essential/layout.css';
@@ -20,8 +21,9 @@
 /* Components */
 @import 'components/buttons.css';
 @import 'components/alerts.css';
-@import 'components/modal.css';
+@import 'components/dialog.css';
 @import 'components/spinner.css';
+@import 'components/accordion.css';
 @import 'breadcrumb.css';
 @import 'pagination.css';
 @import 'embeds.css';
