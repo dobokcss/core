@@ -1,5 +1,5 @@
 /*!
- * DobokCSS v2.2.0
+ * DobokCSS v2.3.0
  * https://dobokcss.github.io
  * License: MIT
  */
@@ -10,7 +10,6 @@
 @import 'colors.css';
 @import 'borders.css';
 @import 'spacing-dimension.css';
-@import 'accordion.css';
 
 /* Essential */
 @import 'essential/layout.css';
